@@ -39,7 +39,7 @@ perhitungan harga otomatis, dan rekap total pendapatan.
 ## Cara Menjalankan
 1. Pasang XAMPP dan nyalakan Apache
 2. Clone repository ini ke folder `htdocs`
-3. Buka `http://localhost/UAS_pemograman_web_liken_febriana_701250025/index.php` di browser
+3. Buka `http://localhost/UAS_pemogramanweb_likenfebriana_701250025/index.php` di browser
 
 ## Teknologi
 PHP, Bootstrap 5, Git & GitHub
