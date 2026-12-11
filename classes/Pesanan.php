@@ -39,7 +39,15 @@ class Pesanan
 
     public function setNoHp(string $noHp): void
     {
-        $this->noHp = trim($noHp);
+        $noHp = trim($noHp);
+
+        if (!ctype_digit($noHp)) {
+            throw new InvalidArgumentException('No. HP harus berupa angka.');
+        }
+        if (strlen($noHp) < 10 || strlen($noHp) > 13) {
+            throw new InvalidArgumentException('No. HP harus sampai 10 sampai 13 digit.');
+        }
+        $this->noHp = $noHp;
     }
 
     // Validasi 2: layanan harus ada di daftar
